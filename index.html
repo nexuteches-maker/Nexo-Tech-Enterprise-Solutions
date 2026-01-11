@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexo Tech Enterprise Solution| Soluciones Digitales</title>
+    <link rel="stylesheet" href="TE.css"> 
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nexo: {
+                            dark: '#0B0F19',       /* Fondo muy oscuro */
+                            card: '#151E32',       /* Fondo tarjetas */
+                            primary: '#06b6d4',    /* Cian Electrico */
+                            accent: '#3b82f6',     /* Azul Real */
+                            glow: 'rgba(6, 182, 212, 0.5)'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Exo 2"', 'sans-serif'],
+                        body: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body antialiased selection:bg-nexo-primary selection:text-black">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-card bg-opacity-90" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <h1 class="font-heading text-3xl font-bold tracking-wider text-white">
+                        Nexo Tech<span class="text-nexo-primary text-4xl dot-pulse">.</span>ES
+                    </h1>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#inicio" class="hover:text-nexo-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Inicio</a>
+                        <a href="#servicios" class="hover:text-nexo-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Servicios</a>
+                        <a href="#aliados" class="hover:text-nexo-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Aliados</a>
+                        <a href="#nosotros" class="hover:text-nexo-primary transition-colors px-3 py-2 rounded-md text-sm font-medium">Empresa</a>
+                        <a href="https://wa.me/573163181814?text=Hola,%20estoy%20listo%20para%20hacer%20mi%20pagina%20web%20Nexu%20Tech%20Enterprise." class="bg-nexo-primary hover:bg-nexo-accent text-black font-bold px-5 py-2 rounded-full transition-all transform hover:scale-105">
+                            Contactar
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <span class="sr-only">Abrir menú</span>
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-nexo-dark border-t border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Inicio</a>
+                <a href="#servicios" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Servicios</a>
+                <a href="#aliados" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Aliados</a>
+                <a href="#nosotros" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Nosotros</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Canvas Background -->
+        <div id="canvas-container"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto" data-aos="zoom-in" data-aos-duration="1000">
+            <span class="text-nexo-primary font-heading tracking-widest uppercase text-sm mb-4 block">Bienvenido al futuro</span>
+            <h1 class="text-5xl md:text-7xl font-heading font-extrabold text-white mb-6 leading-tight">
+                Impulso Digital para <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-nexo-primary to-nexo-accent neon-text">Tu Microempresa</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-400 mb-10">
+                En <strong>Nexo Tech Enterprise</strong>, creamos tu página web, gestionamos tu crecimiento y te conectamos con una red de aliados estratégicos.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#servicios" class="bg-nexo-primary text-black font-bold py-4 px-8 rounded-full shadow-[0_0_20px_rgba(6,182,212,0.4)] hover:shadow-[0_0_30px_rgba(6,182,212,0.6)] transition-all transform hover:-translate-y-1 text-lg">
+                    Ver Servicios
+                </a>
+                <a href="#aliados" class="border border-nexo-primary text-nexo-primary hover:bg-nexo-primary hover:text-black font-bold py-4 px-8 rounded-full transition-all text-lg">
+                    Ver Aliados
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-nexo-primary text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="servicios" class="py-24 relative bg-nexo-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-nexo-primary font-bold uppercase tracking-wide text-sm">Lo que hacemos</h2>
+                <p class="mt-2 text-3xl leading-8 font-heading font-extrabold tracking-tight text-white sm:text-4xl">
+                    Un Ecosistema de Crecimiento
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="glass-card p-8 rounded-2xl neon-border transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-nexo-card rounded-lg flex items-center justify-center mb-6 group-hover:bg-nexo-primary transition-colors">
+                        <i class="fas fa-code text-2xl text-nexo-primary group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Desarrollo Web</h3>
+                    <p class="text-gray-400">Páginas web modernas, rápidas y a bajo costo. Optimizadas para móviles y diseñadas para convertir visitantes en clientes.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card p-8 rounded-2xl neon-border transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-nexo-card rounded-lg flex items-center justify-center mb-6 group-hover:bg-nexo-primary transition-colors">
+                        <i class="fas fa-chart-line text-2xl text-nexo-primary group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Gerencia Empresarial</h3>
+                    <p class="text-gray-400">Asesoría técnica y habilidades directivas. Te ayudamos a organizar tu estructura interna para que puedas crecer sin caos.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card p-8 rounded-2xl neon-border transition-all duration-300 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-nexo-card rounded-lg flex items-center justify-center mb-6 group-hover:bg-nexo-primary transition-colors">
+                        <i class="fas fa-network-wired text-2xl text-nexo-primary group-hover:text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Publicidad & Red de Aliados</h3>
+                    <p class="text-gray-400">Publicidad en nuestra plataforma y redes sociales. Formarás parte de nuestro directorio exclusivo de empresas confiables.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALLIED COMPANIES (DIRECTORIO) -->
+    <section id="aliados" class="py-24 bg-[#080c14] relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-nexo-primary font-bold uppercase tracking-wide text-sm">Nuestra Comunidad</h2>
+                <p class="mt-2 text-3xl leading-8 font-heading font-extrabold tracking-tight text-white sm:text-4xl">
+                    Empresas Aliadas Certificadas
+                </p>
+                <p class="mt-4 text-gray-400">Negocios que confían en Nexo Tech Enterprise y ofrecen servicios de calidad.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Aliado 1 -->
+                <div class="bg-nexo-card rounded-xl p-6 border border-gray-800 hover:border-nexo-primary transition-all duration-300 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mb-4 text-3xl text-white">
+                        
+                        <img src="logoberryGO.jpeg" alt="BerryGo" class="w-16 h-16 object-contain rounded-full">
+                    </div>
+                    <h4 class="text-lg font-bold text-white">BerryGo</h4>
+                    <span class="text-xs text-gray-500 uppercase tracking-wider mb-2">Alimentos</span>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <a href="https://berrygo-arandanos.github.io/BerryGo/" class="text-nexo-primary text-sm hover:underline">Visitar web <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+
+                <!-- Aliado 2 -->
+                <div class="bg-nexo-card rounded-xl p-6 border border-gray-800 hover:border-nexo-primary transition-all duration-300 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mb-4 text-3xl text-white">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white">T Shirts Premuin</h4>
+                    <span class="text-xs text-gray-500 uppercase tracking-wider mb-2">Boutique</span>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="https://tshirtspremiumonline-rgb.github.io/t-shirts_Premium/" class="text-nexo-primary text-sm hover:underline">Visitar Web<i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+
+                 <!-- Aliado 3 -->
+                 <div class="bg-nexo-card rounded-xl p-6 border border-gray-800 hover:border-nexo-primary transition-all duration-300 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mb-4 text-3xl text-white">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white">El Oasis del Sebo</h4>
+                    <span class="text-xs text-gray-500 uppercase tracking-wider mb-2">Salud y Bellesa.</span>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <a href="https://elosaisdelsebo-create.github.io/El-Oasis-Del-Sebo/" class="text-nexo-primary text-sm hover:underline">Visitar web <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+
+                 <!-- Aliado 4 -->
+                 <div class="bg-nexo-card rounded-xl p-6 border border-gray-800 hover:border-nexo-primary transition-all duration-300 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-20 h-20 bg-gray-700 rounded-full flex items-center justify-center mb-4 text-3xl text-white">
+                        <img src="je suis unique.jpeg" alt="Je Suis Unique" class="w-16 h-16 object-contain rounded-full">
+                    </div>
+                    <h4 class="text-lg font-bold text-white">Je Suis Unique</h4>
+                    <span class="text-xs text-gray-500 uppercase tracking-wider mb-2">Acesorios.</span>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                    <a href="" class="text-nexo-primary text-sm hover:underline">Visitar Perfil <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#" class="inline-block px-8 py-3 border border-gray-600 rounded-full hover:bg-white hover:text-black transition-colors">Ver todos los aliados</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPANY INFO (MISION/VISION) -->
+    <section id="nosotros" class="py-24 bg-nexo-dark relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute -right-20 top-40 w-96 h-96 bg-nexo-primary opacity-10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-heading font-bold mb-6 text-white">Nuestra Esencia <span class="text-nexo-primary">.</span></h2>
+                    <p class="text-gray-300 text-lg mb-6">
+                        En Nexo Tech Enterprise no solo hacemos código, construimos puentes hacia el éxito. Entendemos los desafíos del microempresario porque hablamos tu idioma.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-rocket text-nexo-primary text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white">Misión</h4>
+                                <p class="text-gray-400">Democratizar la tecnología de punta y la consultoría gerencial para las microempresas, haciéndolas accesibles y rentables.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-eye text-nexo-accent text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white">Visión</h4>
+                                <p class="text-gray-400">Convertirnos en la plataforma número uno de expansión digital y alianzas comerciales para PYMES en Latinoamérica.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i class="fas fa-heart text-pink-500 text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-xl font-bold text-white">Motivo</h4>
+                                <p class="text-gray-400">Creemos firmemente que el talento local merece herramientas globales para competir y ganar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative" data-aos="fade-left">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-700">
+                        <div class="bg-gradient-to-br from-gray-800 to-black p-8 h-full flex flex-col justify-center items-center text-center">
+                             <i class="fas fa-globe-americas text-9xl text-gray-700 mb-4 opacity-30"></i>
+                             <h3 class="text-3xl font-heading font-bold text-white z-10">Conectando Negocios</h3>
+                             <p class="text-nexo-primary z-10">Desde lo local hasta lo global</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-gray-900" id="contacto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-1">
+                    <h2 class="text-2xl font-heading font-bold text-white mb-4">Nexo<span class="text-nexo-primary">.</span>TE</h2>
+                    <p class="text-gray-500 text-sm">
+                        Nexo Tech Enterprise.<br>
+                        Transformación digital real.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Servicios</h3>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-nexo-primary">Diseño Web</a></li>
+                        <li><a href="#" class="hover:text-nexo-primary">Consultoría</a></li>
+                        <li><a href="#" class="hover:text-nexo-primary">Publicidad</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Empresa</h3>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li><a href="#" class="hover:text-nexo-primary">Aliados</a></li>
+                        <li><a href="#" class="hover:text-nexo-primary">Únete a la red</a></li>
+                        <li><a href="#" class="hover:text-nexo-primary">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Síguenos</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-whatsapp fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-900 text-center text-gray-600 text-sm">
+                &copy; 2025 Nexo Tech Enterprise. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button (Redes) -->
+    <div class="fab-container">
+        <ul class="fab-options">
+            <li>
+                <a href="https://wa.me/573163181814?text=Hola,%20estoy%20listo%20para%20hacer%20mi%20pagina%20web%20Nexu%20Tech%20Enterprise." class="fab-option bg-green-500 border-none hover:bg-green-600" title="WhatsApp">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="fab-option bg-blue-600 border-none hover:bg-blue-700" title="Facebook">
+                    <i class="fab fa-facebook-f text-xl"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="fab-option bg-pink-600 border-none hover:bg-pink-700" title="Instagram">
+                    <i class="fab fa-instagram text-xl"></i>
+                </a>
+            </li>
+        </ul>
+        <div class="fab-icon">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="TE.js"></script>
+</body>
+</html>

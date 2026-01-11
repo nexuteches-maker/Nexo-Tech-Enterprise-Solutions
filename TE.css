@@ -1,0 +1,120 @@
+
+
+        body {
+            background-color: #0B0F19;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        
+        /* Efecto Neon para textos y bordes */
+        .neon-text {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.7);
+        }
+        .neon-border:hover {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.5);
+            border-color: #06b6d4;
+        }
+
+        /* Animación del Punto en el Logo */
+        .dot-pulse {
+            animation: pulse-glow 2s infinite;
+        }
+        @keyframes pulse-glow {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.7); }
+            70% { transform: scale(1.2); box-shadow: 0 0 0 10px rgba(6, 182, 212, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(6, 182, 212, 0); }
+        }
+
+        /* Canvas de partículas */
+        #canvas-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        /* Botón Flotante Redes */
+        .fab-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+        }
+        .fab-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #06b6d4, #3b82f6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .fab-icon:hover {
+            transform: scale(1.1) rotate(90deg);
+        }
+        .fab-options {
+            list-style: none;
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        .fab-container:hover .fab-options {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .fab-option {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #151E32;
+            border: 1px solid #06b6d4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+        .fab-option:hover {
+            background: #06b6d4;
+            color: #000;
+        }
+        
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(21, 30, 50, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0F19; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06b6d4; 
+        }
